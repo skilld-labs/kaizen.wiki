@@ -1,19 +1,25 @@
-Basic drupal 8 theme.
+# Kaizen
 
-## Requirements
-
-- Node.js
-- Yarn
+Drupal starterkit theme for developers.
+From scratch it doesn't have any css or lot of js.
+But it has pack of preconfigured tools and smart methods which allow developers to build modern, multipurpose, component-based themes.
 
 ## Features
 
+- Atomic/BEM structure
+- Storybook styleguide
 - PostCss
+- Custom Modernizr
+- Autoprefixer
+- Custom css properties with polyfill
+- Drupal Color module support
+- Drupal breakpoints.yml config parser in css/js
+- Svg sprite generation(svg-sprite) with polyfill
+- Automatic components creation.
 - Webpack
 - Babel
-- Browsersync
-- eslint
-- custom Modernizr
-- Autoprefixer
-- Drupal Color Module support
-- Drupal breakpoints.yml config parser in css/js
-- Svg sprite generation
+- BrowserSync
+- Eslint with drupal settings and prettier autofix
+- Stylelint with drupal settings extended for postcss
+- Webpack-bundle-analyzer
+- Dockerized build(in next releases).
