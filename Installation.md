@@ -1,9 +1,5 @@
 # Installation
 
-## Drupal
-
-T.B.D
-
 ## Node.js
 
 ### Requirements
@@ -11,5 +7,8 @@ T.B.D
 - Node.js
 - Yarn
 
-
-T.B.D
+Just run in the directory you want to create new kaizen based theme
+```
+npx skilld-labs/kaizen
+```
+and follow installation steps.
