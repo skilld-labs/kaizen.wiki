@@ -7,14 +7,14 @@ But it has pack of preconfigured tools and smart methods which allow developers 
 ## Features
 
 - Atomic/BEM structure
-- Storybook styleguide
+- Storybook
 - PostCss
 - Custom Modernizr
 - Autoprefixer
 - Custom css properties with polyfill
 - Drupal Color module support
 - Drupal breakpoints.yml config parser in css/js
-- Svg sprite generation(svg-sprite) with polyfill
+- Svg sprite generation(svg-sprite-loader) with polyfill
 - Automatic components creation.
 - Webpack
 - Babel
@@ -23,3 +23,7 @@ But it has pack of preconfigured tools and smart methods which allow developers 
 - Stylelint with drupal settings extended for postcss
 - Webpack-bundle-analyzer
 - Dockerized build(in next releases).
+
+## Starterkits
+* Basic. Contains only build tools and components example
+* Primary. Ready to use drupal theme based on kaizen principles. 
