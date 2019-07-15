@@ -7,7 +7,7 @@
 - Node.js
 - Yarn
 
-Just run in the directory you want to create new kaizen based theme
+Just run in the directory you want to create new kaizen based theme:
 ```
 npx skilld-labs/kaizen
 ```
